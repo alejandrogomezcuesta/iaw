@@ -65,3 +65,17 @@ Hola, mundo
 
 Si el comando `php` no se reconoce, comprueba que PHP CLI está instalado y
 reinicia la terminal para que actualice el entorno.
+
+## Mostrar texto con `echo` y `print`
+
+En PHP puedes usar `echo` o `print` para mostrar texto. Para empezar, puedes
+considerarlos casi sinónimos: ambos sirven para escribir una salida en pantalla.
+Aunque tienen algunas diferencias, no es necesario estudiarlas en este nivel.
+
+No hace falta poner el texto entre paréntesis. `echo` y `print` son
+construcciones del lenguaje, no funciones:
+
+```php
+echo "Hola, mundo" . PHP_EOL;
+print "Hola, mundo" . PHP_EOL;
+```
