@@ -75,7 +75,7 @@ Aunque tienen algunas diferencias, no es necesario estudiarlas en este nivel.
 No hace falta poner el texto entre paréntesis. `echo` y `print` son
 construcciones del lenguaje, no funciones:
 
-```php
+```php linenums="1"
 echo "Hola, mundo" . PHP_EOL;
 print "Hola, mundo" . PHP_EOL;
 ```
