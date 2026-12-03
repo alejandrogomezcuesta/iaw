@@ -96,3 +96,5 @@ php --ri xdebug
 ```
 
 Debería aparecer la información de `xdebug`. Si no aparece, pregúntale al profesor porque necesitarás una configuración más compleja.
+
+Y además, en Visual Studio Code instala una extensión que se llama **PHP Debug**.
