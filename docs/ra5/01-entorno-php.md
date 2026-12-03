@@ -79,3 +79,20 @@ construcciones del lenguaje, no funciones:
 echo "Hola, mundo" . PHP_EOL;
 print "Hola, mundo" . PHP_EOL;
 ```
+
+## Habilitar el depurador
+
+Instala Xdebug:
+
+```bash
+sudo apt update
+sudo apt install php-xdebug
+```
+
+Comprueba que PHP-CLI lo carga:
+
+```bash
+php --ri xdebug
+```
+
+Debería aparecer la información de `xdebug`. Si no aparece, pregúntale al profesor porque necesitarás una configuración más compleja.
