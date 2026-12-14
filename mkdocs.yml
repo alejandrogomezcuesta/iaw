@@ -87,8 +87,10 @@ nav:
       - "5 Ejercicios: Variables y expresiones": ra5/05-variables-expresiones-ejercicios.md
       - "6 Teoría: Condiciones": ra5/06-condiciones-teoria.md
       - "7 Ejercicios: Condiciones": ra5/07-condiciones-ejercicios.md
-      - "8 Teoría: Entrada y casting": ra5/08-readline-casting-teoria.md
-      - "9 Ejercicios: Entrada y casting": ra5/09-readline-casting-ejercicios.md
+      - "8 Configuración de Apache y PHP-FPM": ra5/08-configurar-apache-y-php.md
+      - "9 Depurar PHP con xdebug": ra5/09-depurar-php-con-xdebug.md
+      - "10 Teoría: Entrada y casting": ra5/10-form-casting-teoria.md
+      - "11 Ejercicios: Entrada y casting": ra5/11-form-casting-ejercicios.md
   - Primera evaluación:
     - "RA 1 — Preparación del entorno de desarrollo":
         - "Contenidos": ra1/index.md

@@ -168,34 +168,36 @@ En los siguientes ejercicios, utiliza una cadena de condiciones con
 `if`, `elseif` y `else`. Ordena los límites de menor a mayor y comprueba que
 cada posible valor pertenece a un único tramo.
 
-### Ejercicio 13: Clasificación de temperaturas
+### Ejercicio 13: Nivel de batería
 
-Pide o asigna una temperatura y muestra su categoría:
+Pide el porcentaje de batería de un dispositivo y clasifícalo:
 
-- Menor que `0`: bajo cero.
-- Desde `0` hasta menos de `15`: frío.
-- Desde `15` hasta menos de `25`: templado.
-- `25` o más: caluroso.
+- Menor que `0`: valor no válido.
+- Desde `0` hasta menos de `20`: muy baja.
+- Desde `20` hasta menos de `50`: baja.
+- Desde `50` hasta menos de `80`: suficiente.
+- `80` o más: alta.
 
 ```php linenums="1"
 <?php
-$temperatura = 18.5;
-// Clasifica la temperatura usando if, elseif y else.
+$bateria = 42;
+// Clasifica el porcentaje usando if, elseif y else.
 ```
 
-### Ejercicio 14: Tramos de calificación
+### Ejercicio 14: Consumo mensual de agua
 
-La nota está comprendida entre `0` y `10`. Clasifícala según estos tramos:
+Pide el consumo mensual de agua por persona, en metros cúbicos, y clasifícalo:
 
-- Menor que `5`: suspenso.
-- Desde `5` hasta menos de `7`: aprobado.
-- Desde `7` hasta menos de `9`: notable.
-- `9` o más: sobresaliente.
+- Menor que `0`: valor no válido.
+- Desde `0` hasta menos de `4`: bajo.
+- Desde `4` hasta menos de `8`: moderado.
+- Desde `8` hasta menos de `12`: alto.
+- `12` o más: muy alto.
 
 ```php linenums="1"
 <?php
-$nota = 8.5;
-// Clasifica la nota usando if, elseif y else.
+$consumo = 6.5;
+// Clasifica el consumo usando if, elseif y else.
 ```
 
 ### Ejercicio 15: Coste de envío según el importe
@@ -212,6 +214,57 @@ Muestra el coste de envío que corresponde al importe.
 <?php
 $importe = 34.90;
 // Determina el coste de envío usando if, elseif y else.
+```
+
+### Ejercicio 16: Latencia de una conexión
+
+Pide la latencia de una conexión a Internet, en milisegundos, y clasifícala:
+
+- Menor que `0`: valor no válido.
+- Desde `0` hasta menos de `20`: excelente.
+- Desde `20` hasta menos de `50`: buena.
+- Desde `50` hasta menos de `100`: aceptable.
+- Desde `100` hasta menos de `200`: lenta.
+- `200` o más: muy lenta.
+
+```php linenums="1"
+<?php
+$latencia = 75;
+// Clasifica la latencia usando if, elseif y else.
+```
+
+### Ejercicio 17: Peso de un paquete
+
+Pide el peso de un paquete en kilogramos y clasifícalo:
+
+- Menor que `0`: valor no válido.
+- Desde `0` hasta menos de `1`: muy ligero.
+- Desde `1` hasta menos de `5`: ligero.
+- Desde `5` hasta menos de `20`: medio.
+- Desde `20` hasta menos de `50`: pesado.
+- `50` o más: muy pesado.
+
+```php linenums="1"
+<?php
+$peso = 12.5;
+// Clasifica el peso usando if, elseif y else.
+```
+
+### Ejercicio 18: Tiempo de espera
+
+Pide el tiempo de espera en minutos y clasifícalo:
+
+- Menor que `0`: valor no válido.
+- Desde `0` hasta menos de `5`: muy corto.
+- Desde `5` hasta menos de `15`: corto.
+- Desde `15` hasta menos de `30`: moderado.
+- Desde `30` hasta menos de `60`: largo.
+- `60` o más: muy largo.
+
+```php linenums="1"
+<?php
+$espera = 22;
+// Clasifica el tiempo de espera usando if, elseif y else.
 ```
 
 ## Repaso
