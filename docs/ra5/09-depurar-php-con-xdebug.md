@@ -33,6 +33,16 @@ xdebug.client_port=9003
 xdebug.client_host=127.0.0.1
 ```
 
+!!! danger "CONFIGURAR CORRECTAMENTE LA CARPETA `/var/www/html`"
+    Hay que configurar correctamente la carpeta `/var/www/html` haciendo lo siguiente:
+
+    ```bash
+    sudo chmod 2755 -R /var/www/html
+
+    ```
+
+    De esta forma activamos *el bit sticky* para que la configuración de esa carpeta se herede en el resto de ficheros y carpetas que se creen a partir de ahí.
+
 ---
 
 ## Comprobar que xdebug está instalado
